@@ -1,0 +1,17 @@
+{
+  "name": "seo-digital-pr-linkable-assets",
+  "displayName": "Creating Original Data Studies and Tools That Earn Editorial Links (Tạo nghiên cứu dữ liệu và công cụ gốc thu hút backlink báo chí)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/seo-digital-pr-linkable-assets",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Creating Original Data Studies and Tools That Earn Editorial Links | Tạo nghiên cứu dữ liệu và công cụ gốc thu hút backlink báo chí - Xây dựng các báo cáo nghiên cứu gốc",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply seo-digital-pr-linkable-assets (Tạo nghiên cứu dữ liệu và công cụ gốc thu hút backlink báo chí) to my current task",
+    "Validate inputs and checklist for seo-digital-pr-linkable-assets"
+  ]
+}
